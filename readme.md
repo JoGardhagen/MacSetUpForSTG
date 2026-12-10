@@ -53,7 +53,7 @@ Om VS Code C++ Extension Pack saknas installeras det automatiskt.
 
 ```
 ## RaspPaj
-
+<P>Updaterad Script 
 <p>install_rpi2.sh är för raspberry pi
 <br>lägger till clang för att inte använda gnu gcc eller g++.
 <br>Testad och fungerar , att tänka på har man inte uppdaterat Raspberry pi OS
